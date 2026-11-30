@@ -39,8 +39,41 @@ li {
     margin-top: 20px;
 }
 .skill-card {
-    background: white;
-    border: 2px solid #007bff;
-    padding: 20px 30px;
+    background-color: white;
+     border: 2px solid #007bff;
+     border-radius: 8px;
+     padding: 20px 30;
+     font-weight: bold;
+     transition: 0.3s;
+     cursor: pointer;
+}
+.skill-card:hover{
+    background-color: #007bff;
+    color: white;
+    transform: translateY(-5px);
+}
+.contact-section{
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 30px;
+}
+.contact-btn{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color:#222222;
+    text-decoration: none;
+    border-radius: 5px;
     font-weight: bold;
+    transition: 0.3s;
+}
+.contact-btn:hover{
+    background-color: #007bff;
+}
+.footer{
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
 }
