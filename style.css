@@ -36,7 +36,12 @@ li {
 }
 .nav-links{
     display: flex;
-    gap: 20px;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 10px;
+    font-size: 13px;
+    padding: 0;
+    margin: 0;
     list-style: none;
 }
 .nav-links a{
@@ -73,6 +78,8 @@ li {
     margin-top: 15px;
     padding: 12px 25px;
     background-color:#222222;
+    color: white;
+    border: none;
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
@@ -133,12 +140,16 @@ li {
 @media(max-width:600px){
     .navbar{
         flex-direction: column;
-        gap: 15px;
-        padding: 15px;
+        gap: 10px;
+        padding: 14px 10px;
     }
     .nav-links{
-        gap: 15px;
-        font-size: 14px;
+        width: 100%;
+        justify-content: center;
+        gap: 14px;
+    }
+    .nav-links a{
+        font-size: 13px;
     }
     .skills-container{
         flex-direction: column;
