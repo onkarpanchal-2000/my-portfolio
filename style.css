@@ -185,3 +185,17 @@ ul {
     outline: none;
     border-color: var(--primary-color);
 }
+@keyframes fadeup {
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+header,
+main section {
+    animation:fadeup 0.8s ease forwards;
+}
