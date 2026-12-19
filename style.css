@@ -17,11 +17,14 @@ html{
 body {
     background-color: var(--light-bg);
     text-align: center;
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins',Arial,sans-serif;
+    line-height: 1.6;
     margin: 0;
 }
 h1 {
-    color: #0077ff;
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 ul {
     list-style: none;
