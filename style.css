@@ -55,6 +55,21 @@ ul {
 .nav-links a{
     color: white;
     text-decoration: none;
+    position: relative;
+    padding-bottom: 4px;
+}
+.nav-links a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+.nav-links a:hover::after{
+    width: 100%;
 }
 .skills-container {
     display: flex;
