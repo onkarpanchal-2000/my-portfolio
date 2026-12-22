@@ -131,13 +131,16 @@ ul {
     margin: 25px auto 0 auto;
 }
 .project-card{
-    background-color: white;
+    background-color:var(--surface-white);
     border: 1px solid #ddd;
     border-radius: 10px;
     padding: 25px;
     text-align: left;
-    box-shadow: 0 4px 8px rgba(0,0, 0, 0);
+    box-shadow:var(--shadow-soft);
     transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 .project-card:hover{
     transform: translateY(-5px);
@@ -228,4 +231,13 @@ button:focus-visible{
     outline: 3px solid var(--primary-color);
     outline-offset: 3px;
     border-radius: 4px;
+}
+@media print {
+    .navbar,
+    .contact-form{
+        display: none;
+    }
+    body {
+        background-color: white;
+    }
 }
