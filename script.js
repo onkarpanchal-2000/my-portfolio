@@ -1,11 +1,11 @@
 const developerName = "Onkar Panchal";
 const targetRole = "Frontend Developer";
 let completedProjects = 2;
+const isAvailableForHire = true;
 
-console.log("Portfolio loaded successfully!");
-console.log("Developer:",developerName);
-console.log("Role:",targetRole);
-console.log("projects count:",completedProjects);
+console.log("Type of developername:", typeof developerName);
+console.log("Type of completeprojects", typeof completedProjects);
+console.log("Type of isAvailableForHire:",typeof isAvailableForHire);
 
-completedProjects = 3;
-console.log("Updated projects count:", completedProjects);
+const introMessage ='Hi, I am ${developerName}.I am preparing to become a${targetRole}and have built ${completedProjects} projectsso far.';
+console.log(introMessage);
