@@ -1,11 +1,14 @@
-const developerName = "Onkar Panchal";
-const targetRole = "Frontend Developer";
-let completedProjects = 2;
-const isAvailableForHire = true;
+const htmlProjects = 1;
+const cssProjects =2;
+const totalProjects = htmlProjects + cssProjects;
+const requiredProjects ="3";
 
-console.log("Type of developername:", typeof developerName);
-console.log("Type of completeprojects", typeof completedProjects);
-console.log("Type of isAvailableForHire:",typeof isAvailableForHire);
+console.log("TotalPrrojects:",totalProjects);
+console.log("Loose equality (3 == '3'):", totalProjects == requiredProrjects);
+console.log("Strict equality(3 == '3'):", totalProjects ===requiredProjects);
 
-const introMessage ='Hi, I am ${developerName}.I am preparing to become a${targetRole}and have built ${completedProjects} projectsso far.';
-console.log(introMessage);
+const knownHtmlCss = true;
+const knownJavaScript = true;
+const readyforInterview = knownHtmlCss && knownJavaScript && totalProjects >=3;
+
+console.log("Ready for Frontend Interview:",readyForInterview);
