@@ -1,14 +1,15 @@
-const htmlProjects = 1;
-const cssProjects =2;
-const totalProjects = htmlProjects + cssProjects;
-const requiredProjects ="3";
+const completedDays = 19;
+const isAvailableForHire = true;
 
-console.log("TotalPrrojects:",totalProjects);
-console.log("Loose equality (3 == '3'):", totalProjects == requiredProrjects);
-console.log("Strict equality(3 == '3'):", totalProjects ===requiredProjects);
+if (completedDays >= 75) {
+    console.log("Stage: Interview & Portfolio Polish");
+} else if (completedDays >= 46) {
+    console.log("Stage BuildingReact.Js Applications");
+} else if (completedDays >= 16) {
+    console.log("Stage: Core JavaScript Logic");
+} else {
+    console.log("Stage: HTML & CSS Foundtions");
+}
 
-const knownHtmlCss = true;
-const knownJavaScript = true;
-const readyforInterview = knownHtmlCss && knownJavaScript && totalProjects >=3;
-
-console.log("Ready for Frontend Interview:",readyForInterview);
+const hirestatus =isAvailableForHire ? "Open to Frontend Roles" : "Currently Busy";
+console.log("Status:", hirestatus);
